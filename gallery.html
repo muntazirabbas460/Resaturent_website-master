@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites Café - Gallery</title>
+    <meta name="description" content="Browse our gallery featuring delicious food, cozy interiors, and memorable events at Tasty Bites Café.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Tasty Bites Café</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link active" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title fade-in">Gallery</h1>
+            <p class="page-subtitle fade-in" data-delay="200">A visual journey through our café experience</p>
+        </div>
+    </section>
+
+    <!-- Gallery Controls -->
+    <section class="gallery-controls">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="gallery-filter active" data-filter="all">All Photos</button>
+                <button class="gallery-filter" data-filter="food">Food</button>
+                <button class="gallery-filter" data-filter="interior">Interior</button>
+                <button class="gallery-filter" data-filter="events">Events</button>
+                <button class="gallery-filter" data-filter="team">Team</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Food Images -->
+                <div class="gallery-item fade-in" data-category="food">
+                    <img src="https://kimi-web-img.moonshot.cn/img/popmenucloud.com/a4828d366386e841f8bfeb474741b6b3242b0aa2.jpg" alt="Garden Fresh Salad">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Garden Fresh Salad</h3>
+                            <p class="gallery-item-category">Food</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="food" data-delay="100">
+                    <img src="https://kimi-web-img.moonshot.cn/img/s3-media4.fl.yelpcdn.com/cc9f99990c30b78f7686bdd2e7fd01992a567c3c.jpg" alt="Grilled Atlantic Salmon">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Grilled Atlantic Salmon</h3>
+                            <p class="gallery-item-category">Food</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="food" data-delay="200">
+                    <img src="https://kimi-web-img.moonshot.cn/img/amycakesbakes.com/ce299d9f732e57dc8eb7774bf67dab14c66d6eab.jpg" alt="Artisan Chocolate Cake">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Artisan Chocolate Cake</h3>
+                            <p class="gallery-item-category">Food</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="food" data-delay="300">
+                    <img src="https://kimi-web-img.moonshot.cn/img/thebreakfastgourmet.com/c0381a857f301caf1873ab472055472c23c3e2e0.jpg" alt="Gourmet Breakfast Platter">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Gourmet Breakfast Platter</h3>
+                            <p class="gallery-item-category">Food</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="food" data-delay="400">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.tempetourism.com/9f0fe6c1deebe3e04ae8e0e5d8f2ad2067fa49c5.jpg" alt="Signature Cocktails">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Signature Cocktails</h3>
+                            <p class="gallery-item-category">Food</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="food" data-delay="500">
+                    <img src="https://kimi-web-img.moonshot.cn/img/cardipizzeria.com/ef11903f653bbfe75265bda7f1b255b9ea280fd0.jpg" alt="Wood-Fired Margherita Pizza">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Wood-Fired Margherita Pizza</h3>
+                            <p class="gallery-item-category">Food</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interior Images -->
+                <div class="gallery-item fade-in" data-category="interior" data-delay="600">
+                    <img src="https://kimi-web-img.moonshot.cn/img/i.pinimg.com/76de0c41d9cf00b4e2157586f737432674b09e6a.jpg" alt="Cozy Dining Area">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Cozy Dining Area</h3>
+                            <p class="gallery-item-category">Interior</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="interior" data-delay="700">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.dawnvale.com/5809d95e4d12aa2ef667ace7814002541583baa5.jpg" alt="Bar Area">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Bar Area</h3>
+                            <p class="gallery-item-category">Interior</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="interior" data-delay="800">
+                    <img src="https://kimi-web-img.moonshot.cn/img/static.vecteezy.com/01a9af8feced54f4093e95b23d9492a49d1b0d2a.jpeg" alt="Warm Café Atmosphere">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Warm Café Atmosphere</h3>
+                            <p class="gallery-item-category">Interior</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="interior" data-delay="900">
+                    <img src="https://kimi-web-img.moonshot.cn/img/jukeboxy-media.s3.amazonaws.com/84c9728e47e3c6fcedc7a4fb2e51c5cc6857a053.jpg" alt="Artisan Coffee Station">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Artisan Coffee Station</h3>
+                            <p class="gallery-item-category">Interior</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="interior" data-delay="1000">
+                    <img src="https://kimi-web-img.moonshot.cn/img/media.istockphoto.com/9a5b887e391f6f1fab4e27c022f6496b6a9d60fe.jpg" alt="Modern Dining Room">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Modern Dining Room</h3>
+                            <p class="gallery-item-category">Interior</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Images -->
+                <div class="gallery-item fade-in" data-category="team" data-delay="1100">
+                    <img src="resources/chef-sarah.jpg" alt="Chef Sarah Martinez">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Chef Sarah Martinez</h3>
+                            <p class="gallery-item-category">Team</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="team" data-delay="1200">
+                    <img src="resources/manager-mike.jpg" alt="Manager Mike Thompson">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Manager Mike Thompson</h3>
+                            <p class="gallery-item-category">Team</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="team" data-delay="1300">
+                    <img src="resources/barista-emma.jpg" alt="Barista Emma Chen">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Barista Emma Chen</h3>
+                            <p class="gallery-item-category">Team</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="team" data-delay="1400">
+                    <img src="resources/sous-chef-alex.jpg" alt="Sous Chef Alex Rodriguez">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Sous Chef Alex Rodriguez</h3>
+                            <p class="gallery-item-category">Team</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events Images -->
+                <div class="gallery-item fade-in" data-category="events" data-delay="1500">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.franciscosegarra.com/39c8edde1fde2058d8a0804406959de0bf3da829.jpg" alt="Private Dining Event">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Private Dining Event</h3>
+                            <p class="gallery-item-category">Events</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="events" data-delay="1600">
+                    <img src="https://kimi-web-img.moonshot.cn/img/i.pinimg.com/bfa92ea80dffef745e852683696a10ad1611fa35.jpg" alt="Wine Tasting Evening">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Wine Tasting Evening</h3>
+                            <p class="gallery-item-category">Events</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in" data-category="events" data-delay="1700">
+                    <img src="https://kimi-web-img.moonshot.cn/img/i.fbcd.co/e04a11258cb150a8fde7597fb7a03f684a6081c8.jpg" alt="Cooking Workshop">
+                    <div class="gallery-overlay">
+                        <div>
+                            <h3 class="gallery-item-title">Cooking Workshop</h3>
+                            <p class="gallery-item-category">Events</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-info">
+                <h3 class="lightbox-title" id="lightbox-title"></h3>
+                <p class="lightbox-description" id="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Tasty Bites Café. All rights reserved. | Crafted with ❤️ for food lovers</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>

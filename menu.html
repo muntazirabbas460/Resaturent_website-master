@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites Café - Menu</title>
+    <meta name="description" content="Explore our delicious menu featuring breakfast, lunch, dinner, and beverages made with fresh, local ingredients.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Tasty Bites Café</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link active" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title fade-in">Our Menu</h1>
+            <p class="page-subtitle fade-in" data-delay="200">Fresh, local ingredients crafted with passion</p>
+        </div>
+    </section>
+
+    <!-- Menu Controls -->
+    <section class="menu-controls">
+        <div class="container">
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" id="menu-search" class="form-control search-input" placeholder="Search our menu...">
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="category-tabs">
+                <button class="menu-category-tab active" data-category="all">All Items</button>
+                <button class="menu-category-tab" data-category="breakfast">Breakfast</button>
+                <button class="menu-category-tab" data-category="lunch">Lunch</button>
+                <button class="menu-category-tab" data-category="dinner">Dinner</button>
+                <button class="menu-category-tab" data-category="beverages">Beverages</button>
+                <button class="menu-category-tab" data-category="desserts">Desserts</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section class="menu-grid">
+        <div class="container">
+            <div class="row">
+                <!-- Breakfast Items -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="breakfast">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/thebreakfastgourmet.com/c0381a857f301caf1873ab472055472c23c3e2e0.jpg" alt="Gourmet Breakfast Platter" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Gourmet Breakfast Platter</h3>
+                                <span class="menu-item-price">$16.99</span>
+                            </div>
+                            <p class="menu-item-description">Farm-fresh eggs cooked to order, artisan sourdough toast, seasonal fruits, crispy bacon, and premium coffee</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Breakfast</span>
+                                <button class="add-to-cart" data-item="Gourmet Breakfast Platter">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="breakfast">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/www.allrecipes.com/fae813c310d1c5ebc8520dbf45764a62d92dae0c.jpg" alt="Avocado Toast" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Artisan Avocado Toast</h3>
+                                <span class="menu-item-price">$12.99</span>
+                            </div>
+                            <p class="menu-item-description">Sourdough bread topped with smashed avocado, cherry tomatoes, feta cheese, and everything bagel seasoning</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Breakfast</span>
+                                <button class="add-to-cart" data-item="Artisan Avocado Toast">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="breakfast">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/antdisplay.com/9eaadacbe8b3190565d839e21c0cd3082da0adeb.jpg" alt="Cappuccino" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Artisan Cappuccino</h3>
+                                <span class="menu-item-price">$4.99</span>
+                            </div>
+                            <p class="menu-item-description">Double shot of premium espresso with perfectly steamed milk and beautiful latte art</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Breakfast</span>
+                                <button class="add-to-cart" data-item="Artisan Cappuccino">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lunch Items -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="lunch">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/popmenucloud.com/a4828d366386e841f8bfeb474741b6b3242b0aa2.jpg" alt="Garden Fresh Salad" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Garden Fresh Salad</h3>
+                                <span class="menu-item-price">$12.99</span>
+                            </div>
+                            <p class="menu-item-description">Mixed greens with seasonal vegetables, toasted nuts, goat cheese, and our signature vinaigrette</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Lunch</span>
+                                <button class="add-to-cart" data-item="Garden Fresh Salad">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="lunch">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/media.istockphoto.com/99507d68a132c5ac2958abca03c63c3a7fb4b70d.jpg" alt="Quinoa Buddha Bowl" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Quinoa Buddha Bowl</h3>
+                                <span class="menu-item-price">$14.99</span>
+                            </div>
+                            <p class="menu-item-description">Nutrient-rich quinoa with roasted vegetables, chickpeas, avocado, and tahini dressing</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Lunch</span>
+                                <button class="add-to-cart" data-item="Quinoa Buddha Bowl">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="lunch">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/cardipizzeria.com/ef11903f653bbfe75265bda7f1b255b9ea280fd0.jpg" alt="Margherita Pizza" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Wood-Fired Margherita</h3>
+                                <span class="menu-item-price">$18.99</span>
+                            </div>
+                            <p class="menu-item-description">Traditional Neapolitan pizza with fresh mozzarella, San Marzano tomatoes, and basil</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Lunch</span>
+                                <button class="add-to-cart" data-item="Wood-Fired Margherita">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dinner Items -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="dinner">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/s3-media4.fl.yelpcdn.com/cc9f99990c30b78f7686bdd2e7fd01992a567c3c.jpg" alt="Grilled Salmon" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Grilled Atlantic Salmon</h3>
+                                <span class="menu-item-price">$24.99</span>
+                            </div>
+                            <p class="menu-item-description">Fresh salmon with lemon herb butter, roasted seasonal vegetables, and wild rice pilaf</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Dinner</span>
+                                <button class="add-to-cart" data-item="Grilled Atlantic Salmon">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="dinner">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/m.media-amazon.com/91a8219a38c10bea87df8386741b9210562b31ae.jpg" alt="Beef Tenderloin" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Beef Tenderloin</h3>
+                                <span class="menu-item-price">$32.99</span>
+                            </div>
+                            <p class="menu-item-description">Premium beef tenderloin with red wine reduction, garlic mashed potatoes, and seasonal vegetables</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Dinner</span>
+                                <button class="add-to-cart" data-item="Beef Tenderloin">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="dinner">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/www.cerabon.sg/895b03125c266d5e3d92ffe97b8ce9bc25703bcc.jpg" alt="Mushroom Risotto" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Wild Mushroom Risotto</h3>
+                                <span class="menu-item-price">$19.99</span>
+                            </div>
+                            <p class="menu-item-description">Creamy arborio rice with wild mushrooms, truffle oil, and parmesan cheese</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Dinner</span>
+                                <button class="add-to-cart" data-item="Wild Mushroom Risotto">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="beverages">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/www.tempetourism.com/9f0fe6c1deebe3e04ae8e0e5d8f2ad2067fa49c5.jpg" alt="Craft Cocktails" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Signature Cocktails</h3>
+                                <span class="menu-item-price">$11.99</span>
+                            </div>
+                            <p class="menu-item-description">Handcrafted cocktails with premium spirits, fresh herbs, and house-made syrups</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Beverages</span>
+                                <button class="add-to-cart" data-item="Signature Cocktails">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="beverages">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/www.lecreuset.com/4227c6d5a2ff276501be2100fe635d663cb0a086.jpg" alt="Fresh Juice" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Cold-Pressed Juices</h3>
+                                <span class="menu-item-price">$6.99</span>
+                            </div>
+                            <p class="menu-item-description">Daily fresh-pressed juices with seasonal fruits and vegetables</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Beverages</span>
+                                <button class="add-to-cart" data-item="Cold-Pressed Juices">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="beverages">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/static1.squarespace.com/a6cfb6d9826309645dbed1046d7ce45aab1e6c7f.jpg" alt="Artisan Tea" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Artisan Tea Selection</h3>
+                                <span class="menu-item-price">$4.99</span>
+                            </div>
+                            <p class="menu-item-description">Premium loose-leaf teas from around the world, expertly brewed</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Beverages</span>
+                                <button class="add-to-cart" data-item="Artisan Tea Selection">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="col-lg-4 col-md-6 menu-item" data-category="desserts">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/amycakesbakes.com/ce299d9f732e57dc8eb7774bf67dab14c66d6eab.jpg" alt="Chocolate Cake" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Artisan Chocolate Cake</h3>
+                                <span class="menu-item-price">$8.99</span>
+                            </div>
+                            <p class="menu-item-description">Rich chocolate layers with ganache frosting and seasonal berry compote</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Desserts</span>
+                                <button class="add-to-cart" data-item="Artisan Chocolate Cake">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="desserts">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/redcurrantbakery.com/59d7b59d280fa3d5ca534a54b7e46adf4d620687.jpg" alt="Seasonal Tart" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Seasonal Fruit Tart</h3>
+                                <span class="menu-item-price">$7.99</span>
+                            </div>
+                            <p class="menu-item-description">Fresh seasonal fruits on vanilla custard with a buttery pastry crust</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Desserts</span>
+                                <button class="add-to-cart" data-item="Seasonal Fruit Tart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 menu-item" data-category="desserts">
+                    <div class="h-100">
+                        <img src="https://kimi-web-img.moonshot.cn/img/i.ytimg.com/c08eac683535fab1122f212a40b9d15004373616.jpg" alt="Tiramisu" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Classic Tiramisu</h3>
+                                <span class="menu-item-price">$9.99</span>
+                            </div>
+                            <p class="menu-item-description">Traditional Italian dessert with espresso-soaked ladyfingers and mascarpone cream</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-category">Desserts</span>
+                                <button class="add-to-cart" data-item="Classic Tiramisu">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Tasty Bites Café. All rights reserved. | Crafted with ❤️ for food lovers</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites Café - About Us</title>
+    <meta name="description" content="Learn about Tasty Bites Café's story, meet our passionate team, and discover our commitment to fresh, local ingredients.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    
+    <!-- Custom CSS -->
+   <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Tasty Bites Café</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title fade-in">About Us</h1>
+            <p class="page-subtitle fade-in" data-delay="200">Our story, our team, our passion</p>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="section-padding story-section">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text slide-in-left">
+                    <h2 class="section-title text-start">Our Story</h2>
+                    <p class="mb-4">Tasty Bites Café was born from a simple dream: to create a space where exceptional food meets warm hospitality. Founded in 2018 by Chef Sarah Martinez, our café began as a small corner establishment with big ambitions.</p>
+                    <p class="mb-4">What started as a passion project quickly grew into a beloved community gathering spot. We believe that great food tells a story – of tradition, innovation, and the hands that prepare it. Every dish we serve reflects our commitment to quality, sustainability, and the joy of sharing a meal.</p>
+                    <p class="mb-4">Today, we're proud to be more than just a restaurant. We're a place where friendships are forged, celebrations are honored, and every guest becomes part of our extended family.</p>
+                </div>
+                <div class="story-image slide-in-right">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.dawnvale.com/5809d95e4d12aa2ef667ace7814002541583baa5.jpg" alt="Restaurant Interior" class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2018</div>
+                        <h3 class="timeline-title">The Beginning</h3>
+                        <p class="timeline-description">Tasty Bites Café opens its doors with a simple menu and a dream to serve exceptional food.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" data-delay="200">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2019</div>
+                        <h3 class="timeline-title">First Recognition</h3>
+                        <p class="timeline-description">Named "Best New Café" by Local Food Magazine and gained a loyal following.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" data-delay="400">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2021</div>
+                        <h3 class="timeline-title">Expansion</h3>
+                        <p class="timeline-description">Expanded our kitchen and seating area to accommodate growing demand.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" data-delay="600">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <h3 class="timeline-title">Community Partner</h3>
+                        <p class="timeline-description">Launched our farm-to-table program, partnering with 25 local farmers and producers.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in" data-delay="800">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2024</div>
+                        <h3 class="timeline-title">Looking Forward</h3>
+                        <p class="timeline-description">Continuing to innovate while staying true to our roots of quality and hospitality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title fade-in">Meet Our Team</h2>
+            <p class="section-subtitle fade-in" data-delay="100">The passionate people behind every delicious experience</p>
+            
+            <div class="team-grid">
+                <div class="team-card fade-in" data-delay="200">
+                    <div class="team-card-inner">
+                        <div class="team-card-front">
+                            <img src="resources/chef-sarah.jpg" alt="Chef Sarah Martinez" class="team-image">
+                            <div class="team-info">
+                                <h3 class="team-name">Sarah Martinez</h3>
+                                <p class="team-role">Executive Chef & Founder</p>
+                            </div>
+                        </div>
+                        <div class="team-card-back">
+                            <h3 class="team-back-name">Sarah Martinez</h3>
+                            <p class="team-back-role">Executive Chef & Founder</p>
+                            <p class="team-back-description">With 15 years of culinary experience and training from Le Cordon Bleu, Sarah brings creativity and passion to every dish. Her vision of sustainable, locally-sourced cuisine drives our menu innovation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card fade-in" data-delay="400">
+                    <div class="team-card-inner">
+                        <div class="team-card-front">
+                            <img src="resources/manager-mike.jpg" alt="Mike Thompson" class="team-image">
+                            <div class="team-info">
+                                <h3 class="team-name">Mike Thompson</h3>
+                                <p class="team-role">General Manager</p>
+                            </div>
+                        </div>
+                        <div class="team-card-back">
+                            <h3 class="team-back-name">Mike Thompson</h3>
+                            <p class="team-back-role">General Manager</p>
+                            <p class="team-back-description">Mike's 12 years in hospitality management ensures every guest experience is exceptional. His attention to detail and warm leadership style sets the tone for our entire team.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card fade-in" data-delay="600">
+                    <div class="team-card-inner">
+                        <div class="team-card-front">
+                            <img src="resources/barista-emma.jpg" alt="Emma Chen" class="team-image">
+                            <div class="team-info">
+                                <h3 class="team-name">Emma Chen</h3>
+                                <p class="team-role">Head Barista</p>
+                            </div>
+                        </div>
+                        <div class="team-card-back">
+                            <h3 class="team-back-name">Emma Chen</h3>
+                            <p class="team-back-role">Head Barista</p>
+                            <p class="team-back-description">Emma is our coffee artist, creating perfect espresso drinks and training our barista team. Her passion for coffee culture and latte art elevates our beverage program.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card fade-in" data-delay="800">
+                    <div class="team-card-inner">
+                        <div class="team-card-front">
+                            <img src="resources/sous-chef-alex.jpg" alt="Alex Rodriguez" class="team-image">
+                            <div class="team-info">
+                                <h3 class="team-name">Alex Rodriguez</h3>
+                                <p class="team-role">Sous Chef</p>
+                            </div>
+                        </div>
+                        <div class="team-card-back">
+                            <h3 class="team-back-name">Alex Rodriguez</h3>
+                            <p class="team-back-role">Sous Chef</p>
+                            <p class="team-back-description">Alex brings precision and creativity to our kitchen operations. With expertise in seasonal cooking and plate presentation, he ensures every dish meets our high standards.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section-padding values-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Our Values</h2>
+            <p class="section-subtitle fade-in" data-delay="100">The principles that guide everything we do</p>
+            
+            <div class="values-grid">
+                <div class="value-card fade-in" data-delay="200">
+                    <div class="value-icon">🌱</div>
+                    <h3 class="value-title">Fresh & Local</h3>
+                    <p class="value-description">We source ingredients from local farms and producers, ensuring the freshest seasonal flavors while supporting our community.</p>
+                </div>
+
+                <div class="value-card fade-in" data-delay="400">
+                    <div class="value-icon">🤝</div>
+                    <h3 class="value-title">Hospitality</h3>
+                    <p class="value-description">Every guest is treated like family. We create warm, welcoming experiences that make people want to return again and again.</p>
+                </div>
+
+                <div class="value-card fade-in" data-delay="600">
+                    <div class="value-icon">🎨</div>
+                    <h3 class="value-title">Creativity</h3>
+                    <p class="value-description">We constantly innovate while respecting culinary traditions, creating dishes that are both familiar and exciting.</p>
+                </div>
+
+                <div class="value-card fade-in" data-delay="800">
+                    <div class="value-icon">♻️</div>
+                    <h3 class="value-title">Sustainability</h3>
+                    <p class="value-description">From composting to reusable packaging, we're committed to reducing our environmental impact and promoting sustainable practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section-padding stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-6">
+                    <div class="stat-item fade-in">
+                        <span class="stat-number counter" data-target="5">6</span>
+                        <span class="stat-label">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item fade-in" data-delay="200">
+                        <span class="stat-number counter" data-target="15000">3344</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item fade-in" data-delay="400">
+                        <span class="stat-number counter" data-target="120">23</span>
+                        <span class="stat-label">Signature Dishes</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item fade-in" data-delay="600">
+                        <span class="stat-number counter" data-target="25">50</span>
+                        <span class="stat-label">Local Partners</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Tasty Bites Café. All rights reserved. | Crafted with ❤️ for food lovers</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
